@@ -1,5 +1,5 @@
-# EP2 Deep Learning DLY0100 - CNN personajes de Los Simpsons
-# Versiones exactas con las que se ejecuto el cuaderno (Python 3.11, Windows, CPU)
+# TLY1102 - Clasificacion de personajes de Los Simpson
+# Dependencias para una ejecucion local en Python 3.11. Colab usa su entorno preinstalado.
 
 tensorflow==2.21.0
 keras==3.15.1

@@ -1,0 +1,79 @@
+{
+  "dataset": {
+    "desarrollo_util": 18992,
+    "train": 15193,
+    "validacion": 3799,
+    "test": 890,
+    "cruces_exactos_excluidos": 0
+  },
+  "equipo": "GPU",
+  "recomendado": "CNN",
+  "configuraciones": {
+    "CNN": {
+      "dropout": 0.4,
+      "lr": 0.001,
+      "aumento": true,
+      "batchnorm": false
+    },
+    "MLP": {
+      "dropout": 0.15,
+      "lr": 0.001,
+      "ancho": 256
+    }
+  },
+  "validacion": {
+    "CNN": {
+      "Variante": "Sin BatchNorm",
+      "F1 val": 0.8734945054946794,
+      "Accuracy val": 0.877072913924717,
+      "Loss val": 0.47116976976394653,
+      "Brecha acc.": 0.042429447174072266,
+      "Mejor época": 19,
+      "Épocas hechas": 20,
+      "Segundos": 55.641802067000015,
+      "Parámetros": 2195282
+    },
+    "MLP": {
+      "Variante": "Dropout 0,15",
+      "F1 val": 0.5757649320563017,
+      "Accuracy val": 0.5812055804158989,
+      "Loss val": 1.5219495296478271,
+      "Brecha acc.": 0.1940198540687561,
+      "Mejor época": 20,
+      "Épocas hechas": 20,
+      "Segundos": 19.353420105999987,
+      "Parámetros": 3181714
+    }
+  },
+  "test": {
+    "CNN": {
+      "Accuracy test": 0.9382022471910112,
+      "Precision macro": 0.9415406443188101,
+      "Recall macro": 0.938081005451826,
+      "F1 macro": 0.9375322198938149,
+      "ROC-AUC OvR": 0.9976938500061876,
+      "F1 val": 0.8734945054946794,
+      "Segundos": 55.641802067000015,
+      "Parámetros": 2195282,
+      "Épocas hechas": 20
+    },
+    "MLP": {
+      "Accuracy test": 0.7460674157303371,
+      "Precision macro": 0.7787174485565349,
+      "Recall macro": 0.7461222077483476,
+      "F1 macro": 0.7496720802524952,
+      "ROC-AUC OvR": 0.9724426353692824,
+      "F1 val": 0.5757649320563017,
+      "Segundos": 19.353420105999987,
+      "Parámetros": 3181714,
+      "Épocas hechas": 20
+    }
+  },
+  "rechazo": {
+    "umbral": 0.6,
+    "cobertura": 0.9393258426966292,
+    "acierto_aceptadas": 0.9700956937799043,
+    "validacion_cumple_ambas_metas": false
+  },
+  "brecha_recall_menores_mayores_pp": -1.5784323185539018
+}
