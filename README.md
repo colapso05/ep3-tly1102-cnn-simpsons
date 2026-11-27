@@ -4,7 +4,7 @@
 
 **Duoc UC · TLY1102 · Sección 001D**
 
-**Cuaderno** [EP3 ejecutada](notebooks/EP3_TLY1102_CNN_Simpsons_final.ipynb) · [Abrir en Google Colab](https://colab.research.google.com/github/colapso05/ep2-tly1102-cnn-simpsons/blob/main/notebooks/EP3_TLY1102_CNN_Simpsons_final.ipynb)
+**Cuaderno** [EP3 ejecutada](notebooks/EP3_TLY1102_CNN_Simpsons_final.ipynb) · [Abrir en Google Colab](https://colab.research.google.com/github/colapso05/ep3-tly1102-cnn-simpsons/blob/main/notebooks/EP3_TLY1102_CNN_Simpsons_final.ipynb)
 
 ## Problema y objetivos
 
@@ -53,7 +53,7 @@ La matriz de confusión identifica los pares difíciles y la auditoría usa sopo
 
 ## Reproducir en Colab
 
-1. [Abre el notebook de EP3](https://colab.research.google.com/github/colapso05/ep2-tly1102-cnn-simpsons/blob/main/notebooks/EP3_TLY1102_CNN_Simpsons_final.ipynb).
+1. [Abre el notebook de EP3](https://colab.research.google.com/github/colapso05/ep3-tly1102-cnn-simpsons/blob/main/notebooks/EP3_TLY1102_CNN_Simpsons_final.ipynb).
 2. Selecciona **Entorno de ejecución → Cambiar tipo → GPU** si está disponible.
 3. Usa **Ejecutar todo**. La primera ejecución descarga el ZIP público y extrae las clases necesarias. El pipeline genera las tablas de nuevo desde las imágenes.
 
